@@ -31,7 +31,7 @@ namespace HkmpItemSync.Sync
                         throw new InvalidDataException("The embedded vanilla item catalog is empty or invalid.");
 
                     var result = new List<(string location, string item)>(entries.Count);
-                    var seen = new HashSet<string>(StringComparer.Ordinal);
+                    var seen = new Dictionary<string, int>(StringComparer.Ordinal);
                     foreach (var entry in entries)
                     {
                         if (entry == null || string.IsNullOrWhiteSpace(entry.location) || string.IsNullOrWhiteSpace(entry.item))
@@ -40,8 +40,14 @@ namespace HkmpItemSync.Sync
                         var location = entry.location.Trim();
                         var item = entry.item.Trim();
                         var key = location + "\0" + item;
-                        if (seen.Add(key))
-                            result.Add((location, item));
+                        var maximumOccurrences =
+                            key == "Sly\0Mask_Shard" || key == "Sly_(Key)\0Mask_Shard" ? 2 :
+                            key == "Salubra\0Charm_Notch" ? 4 : 1;
+                        int occurrenceCount;
+                        seen.TryGetValue(key, out occurrenceCount);
+                        if (occurrenceCount >= maximumOccurrences) continue;
+                        seen[key] = occurrenceCount + 1;
+                        result.Add((location, item));
                     }
 
                     if (result.Count == 0)

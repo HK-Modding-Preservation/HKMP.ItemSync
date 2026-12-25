@@ -786,15 +786,15 @@ namespace HkmpItemSync.UI
 
         private void OnUiSetState(On.UIManager.orig_SetState original, UIManager manager, UIState state)
         {
-            if (state != UIState.PAUSED)
+            if (state != UIState.PAUSED && manager != null && manager.uiState == UIState.PAUSED &&
+                Input.GetKeyDown(KeyCode.Escape) && _pauseVisible && _panelOpen &&
+                _escapeHandledFrame != Time.frameCount)
             {
-                if (_escapeHandledFrame == Time.frameCount) return;
-                if (_pauseVisible && _panelOpen && Input.GetKeyDown(KeyCode.Escape))
-                {
-                    HandleEscapeKey(EventSystem.current == null ? null : EventSystem.current.currentSelectedGameObject);
-                    return;
-                }
+                HandleEscapeKey(EventSystem.current == null ? null : EventSystem.current.currentSelectedGameObject);
             }
+
+            // Never swallow the game's UI-state transition. The previous early returns left
+            // GameManager and UIManager in different states after Escape.
             original(manager, state);
             if (_currentUiState == state && _hostWindowVisible) return;
             _currentUiState = state;
@@ -1198,7 +1198,7 @@ namespace HkmpItemSync.UI
             _panelOpen = false;
             _focusLine.gameObject.SetActive(false);
             _lastSelectedControl = null;
-            if (_tongueButton.isActiveAndEnabled) _tongueButton.Select();
+            ClearSelection(_canvasRect);
             UpdatePanelPosition();
         }
 

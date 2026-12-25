@@ -576,6 +576,14 @@
     "category": "Switches"
   },
   {
+    "field": "cityLift1",
+    "category": "Switches"
+  },
+  {
+    "field": "cityLift2",
+    "category": "Switches"
+  },
+  {
     "field": "cityLift1_isUp",
     "category": "Switches"
   },
@@ -589,10 +597,6 @@
   },
   {
     "field": "cityBridge2",
-    "category": "Switches"
-  },
-  {
-    "field": "liftArrival",
     "category": "Switches"
   },
   {

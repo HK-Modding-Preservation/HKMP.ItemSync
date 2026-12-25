@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using HkmpItemSync.Diagnostics;
 using System.Collections.Generic;
 using System.Linq;
@@ -41,6 +41,7 @@ namespace HkmpItemSync.World
                     }
                 }
             };
+            new ElevatorWorldProvider(RegisterBinding);
             _transitionAdapter = new TransitionStateAdapter(this);
             ItemSyncDiagnostics.Record("WORLD", "WORLD_STATE_ENGINE_READY", "bindings=" + _bindings.Count + "; pending=" + _pendingStates.Count);
         }
@@ -130,7 +131,9 @@ namespace HkmpItemSync.World
 
         public void Apply(WorldStateDto state)
         {
-            if (state == null || string.IsNullOrWhiteSpace(state.StateId) || RoomSettingsDto.IsLocalEquipment(state.StateId) ||
+            if (state == null || string.IsNullOrWhiteSpace(state.StateId) ||
+                state.StateId == "playerdata/liftArrival" ||
+                RoomSettingsDto.IsLocalEquipment(state.StateId) ||
                 PlayerDataWorldProvider.IsDerivedSlyState(state.StateId)) return;
             if (RoomSettingsDto.IsLogOnly(state.Category, state.Subcategory)) return;
             if (state.StateId == "playerdata/geo") _pendingLocalStates.Remove(state.StateId);

@@ -18,6 +18,12 @@ namespace HkmpItemSync.Teams
         private static MethodInfo _currentTeamsMethod;
         private static MethodInfo _deleteTeamMethod;
         private static int? _lastBridgeLookup;
+        private const uint CurrentTeamIdCacheIntervalMilliseconds = 100;
+        private static readonly object CurrentTeamIdCacheLock = new object();
+        private static IClientManager _cachedCurrentTeamManager;
+        private static int _cachedCurrentTeamId;
+        private static int _lastCurrentTeamIdLookup;
+        private static bool _hasCachedCurrentTeamId;
 
         internal sealed class TeamOption
         {
@@ -197,25 +203,56 @@ namespace HkmpItemSync.Teams
         internal static int GetCurrentTeamId(IClientManager clientManager)
         {
             EnsureBridge(true);
-            try
+            lock (CurrentTeamIdCacheLock)
             {
-                var addon = GetAddonInstance();
-                if (addon != null && _currentTeamIdProperty?.GetValue(addon, null) is int teamId &&
-                    teamId >= 0 && teamId <= byte.MaxValue) return teamId;
+                var now = Environment.TickCount;
+                if (_hasCachedCurrentTeamId && ReferenceEquals(clientManager, _cachedCurrentTeamManager) &&
+                    unchecked((uint)(now - _lastCurrentTeamIdLookup)) < CurrentTeamIdCacheIntervalMilliseconds)
+                    return _cachedCurrentTeamId;
+
+                _lastCurrentTeamIdLookup = now;
+                try
+                {
+                    var addon = GetAddonInstance();
+                    if (addon != null && _currentTeamIdProperty?.GetValue(addon, null) is int teamId &&
+                        teamId >= 0 && teamId <= byte.MaxValue)
+                    {
+                        _cachedCurrentTeamManager = clientManager;
+                        _cachedCurrentTeamId = teamId;
+                        _hasCachedCurrentTeamId = true;
+                        return teamId;
+                    }
+                }
+                catch { }
+
+                _hasCachedCurrentTeamId = false;
+                _cachedCurrentTeamManager = null;
             }
-            catch { }
+
             return clientManager == null ? 0 : Convert.ToInt32(clientManager.Team);
+        }
+
+        private static void InvalidateCurrentTeamIdCache()
+        {
+            lock (CurrentTeamIdCacheLock)
+            {
+                _hasCachedCurrentTeamId = false;
+                _cachedCurrentTeamManager = null;
+            }
         }
 
         public static bool TrySelectTeam(int teamId, IClientManager clientManager, object netClient)
         {
             if (teamId < 1 || teamId > byte.MaxValue || clientManager == null || netClient == null) return false;
+            EnsureBridge(true);
+            InvalidateCurrentTeamIdCache();
             if (GetCurrentTeamId(clientManager) == teamId) return true;
             if (teamId <= 4)
             {
                 try
                 {
                     clientManager.ChangeTeam((Hkmp.Game.Team)teamId);
+                    InvalidateCurrentTeamIdCache();
                     return true;
                 }
                 catch (InvalidOperationException) { return false; }
@@ -227,6 +264,7 @@ namespace HkmpItemSync.Teams
             try
             {
                 _selectTeamMethod.Invoke(addon, new object[] { (byte)teamId });
+                InvalidateCurrentTeamIdCache();
                 return true;
             }
             catch

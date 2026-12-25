@@ -2526,5 +2526,137 @@
   {
     "location": "Lore_Tablet-Path_of_Pain_Entrance",
     "item": "Lore_Tablet-Path_of_Pain_Entrance"
+  },
+  {
+    "location": "Sly",
+    "item": "Mask_Shard"
+  },
+  {
+    "location": "Sly_(Key)",
+    "item": "Mask_Shard"
+  },
+  {
+    "location": "Iselda",
+    "item": "Crossroads_Map"
+  },
+  {
+    "location": "Iselda",
+    "item": "Greenpath_Map"
+  },
+  {
+    "location": "Iselda",
+    "item": "Fog_Canyon_Map"
+  },
+  {
+    "location": "Iselda",
+    "item": "Fungal_Wastes_Map"
+  },
+  {
+    "location": "Iselda",
+    "item": "City_of_Tears_Map"
+  },
+  {
+    "location": "Iselda",
+    "item": "Royal_Waterways_Map"
+  },
+  {
+    "location": "Iselda",
+    "item": "Crystal_Peak_Map"
+  },
+  {
+    "location": "Iselda",
+    "item": "Resting_Grounds_Map"
+  },
+  {
+    "location": "Iselda",
+    "item": "Howling_Cliffs_Map"
+  },
+  {
+    "location": "Iselda",
+    "item": "Deepnest_Map"
+  },
+  {
+    "location": "Iselda",
+    "item": "Kingdom's_Edge_Map"
+  },
+  {
+    "location": "Iselda",
+    "item": "Queen's_Gardens_Map"
+  },
+  {
+    "location": "Iselda",
+    "item": "Ancient_Basin_Map"
+  },
+  {
+    "location": "Iselda",
+    "item": "Bench_Pin"
+  },
+  {
+    "location": "Iselda",
+    "item": "Cocoon_Pin"
+  },
+  {
+    "location": "Iselda",
+    "item": "Whispering_Root_Pin"
+  },
+  {
+    "location": "Iselda",
+    "item": "Warrior's_Grave_Pin"
+  },
+  {
+    "location": "Iselda",
+    "item": "Vendor_Pin"
+  },
+  {
+    "location": "Iselda",
+    "item": "Stag_Station_Pin"
+  },
+  {
+    "location": "Iselda",
+    "item": "Tram_Pin"
+  },
+  {
+    "location": "Iselda",
+    "item": "Hot_Spring_Pin"
+  },
+  {
+    "location": "Iselda",
+    "item": "Scarab_Marker"
+  },
+  {
+    "location": "Iselda",
+    "item": "Shell_Marker"
+  },
+  {
+    "location": "Iselda",
+    "item": "Token_Marker"
+  },
+  {
+    "location": "Iselda",
+    "item": "Gleaming_Marker"
+  },
+  {
+    "location": "Leg_Eater",
+    "item": "Fragile_Heart_Repair"
+  },
+  {
+    "location": "Leg_Eater",
+    "item": "Fragile_Greed_Repair"
+  },
+  {
+    "location": "Leg_Eater",
+    "item": "Fragile_Strength_Repair"
+  },
+  {
+    "location": "Salubra",
+    "item": "Charm_Notch"
+  },
+  {
+    "location": "Salubra",
+    "item": "Charm_Notch"
+  },
+  {
+    "location": "Salubra",
+    "item": "Charm_Notch"
   }
 ]

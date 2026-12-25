@@ -79,6 +79,12 @@ namespace HkmpItemSync.Sync
                 locpmt.Location is ItemChanger.Locations.StartLocation;
         }
 
+        private static bool IsSlyShop(AbstractPlacement placement)
+        {
+            return placement != null &&
+                (placement.Name == "Sly" || placement.Name == "Sly_(Key)");
+        }
+
         private static void OptionalAddItemCost(AbstractItem item, AbstractPlacement placement)
         {
             int geoCost = 0, essenceCost = 0, grubCost = 0;
@@ -87,7 +93,7 @@ namespace HkmpItemSync.Sync
             switch (item.name)
             {
 
-                case ItemNames.Mask_Shard when placement.Name.StartsWith("Sly"):
+                case ItemNames.Mask_Shard when IsSlyShop(placement):
                     geoCost = slyMaskShardsCosts[Math.Min(s_slyShellFrag, slyMaskShardsCosts.Length - 1)];
                     s_slyShellFrag++;
                     switch (s_slyShellFrag)
@@ -111,7 +117,7 @@ namespace HkmpItemSync.Sync
                             break;
                     }
                     break;
-                case ItemNames.Vessel_Fragment when placement.Name.StartsWith("Sly"):
+                case ItemNames.Vessel_Fragment when IsSlyShop(placement):
                     geoCost = slyVesselFragmentsCosts[Math.Min(s_slyVesselFrag, slyVesselFragmentsCosts.Length - 1)];
                     s_slyVesselFrag++;
                     switch (s_slyVesselFrag)
@@ -126,7 +132,7 @@ namespace HkmpItemSync.Sync
                             break;
                     }
                     break;
-                case ItemNames.Elegant_Key:
+                case ItemNames.Elegant_Key when placement.Name == "Sly_(Key)":
                     item.AddTag<PDBoolShopReqTag>().fieldName = nameof(PlayerData.gaveSlykey);
                     geoCost = 800; break;
                 case ItemNames.Lumafly_Lantern:
@@ -135,17 +141,17 @@ namespace HkmpItemSync.Sync
                     geoCost = 300; break;
                 case ItemNames.Stalwart_Shell:
                     geoCost = 200; break;
-                case ItemNames.Heavy_Blow:
+                case ItemNames.Heavy_Blow when placement.Name == "Sly_(Key)":
                     item.AddTag<PDBoolShopReqTag>().fieldName = nameof(PlayerData.gaveSlykey);
                     geoCost = 350; break;
-                case ItemNames.Sprintmaster:
+                case ItemNames.Sprintmaster when placement.Name == "Sly_(Key)":
                     item.AddTag<PDBoolShopReqTag>().fieldName = nameof(PlayerData.gaveSlykey);
                     geoCost = 400; break;
-                case ItemNames.Rancid_Egg when placement.Name.StartsWith("Sly"):
-                    item.AddTag<PDBoolShopReqTag>().fieldName = nameof(PlayerData.gaveSlykey);
+                case ItemNames.Rancid_Egg when placement.Name == "Sly":
+                    item.AddTag<SetIBoolOnGiveTag>().Bool = new PDBool(nameof(PlayerData.slyRancidEgg));
                     geoCost = 60; break;
-                case ItemNames.Simple_Key:
-                    item.AddTag<PDBoolShopReqTag>().fieldName = nameof(PlayerData.gaveSlykey);
+                case ItemNames.Simple_Key when placement.Name == "Sly":
+                    item.AddTag<SetIBoolOnGiveTag>().Bool = new PDBool(nameof(PlayerData.slySimpleKey));
                     geoCost = 950; break;
 
                 case ItemNames.Fragile_Heart:
@@ -284,7 +290,7 @@ namespace HkmpItemSync.Sync
                     geoCost = 180; break;
                 case ItemNames.Gleaming_Marker:
                     item.AddTag<PDBoolShopReqTag>().fieldName = nameof(PlayerData.hasDash);
-                    geoCost = 100; break;
+                    geoCost = 210; break;
 
                 case ItemNames.Unbreakable_Heart:
                     if (placement is ISingleCostPlacement singleCost12000) singleCost12000.Cost = Cost.NewGeoCost(12000); break;

@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
@@ -2038,6 +2038,9 @@ namespace HkmpItemSync.Server.Rooms
             var room = FindRoomForPlayer(playerId);
             if (room == null) return;
             var ownerChanged = room.OwnerId == playerId;
+            var previousOwnerId = room.OwnerId;
+            var previousStatus = room.Status;
+            var previousSessionId = room.SessionId ?? string.Empty;
             room.Members.Remove(playerId);
             room.BaselineExpected.Remove(playerId);
             room.Baselines.Remove(playerId);
@@ -2070,11 +2073,24 @@ namespace HkmpItemSync.Server.Rooms
                 room.EmptySinceUtcTicks = DateTime.UtcNow.Ticks;
                 if (room.Status == RoomStatus.Lobby) room.Status = RoomStatus.Created;
             }
+
+            if (previousStatus == RoomStatus.Running)
+            {
+                room.Status = RoomStatus.Running;
+                room.SessionId = previousSessionId;
+            }
+
             Persist(room);
             if (notify) SendRoomState(playerId, null);
             BroadcastRoomState(room);
             if (ownerChanged)
             {
+                ItemSyncDiagnostics.Record("ROOM.SERVER", "ROOM_OWNER_HANDOFF",
+                    "room=" + room.RoomId + "; oldOwner=" + previousOwnerId + "; newOwner=" + room.OwnerId +
+                    "; previousStatus=" + previousStatus + "; status=" + room.Status +
+                    "; session=" + (room.SessionId ?? string.Empty) + "; members=" + room.Members.Count +
+                    "; sessionPreserved=" + (previousStatus != RoomStatus.Running ||
+                        room.Status == RoomStatus.Running && string.Equals(previousSessionId, room.SessionId ?? string.Empty, StringComparison.Ordinal)));
                 foreach (var member in room.Members.Values.ToList())
                     SendRoomDirectory(member.PlayerId);
             }
@@ -2386,8 +2402,8 @@ namespace HkmpItemSync.Server.Rooms
                 message = "This room is bound to your original personal save. Restore the saved ItemSync session from the title screen; joining with a different save is not allowed.";
                 return false;
             }
-            if (!string.IsNullOrWhiteSpace(recoverySessionId) &&
-                !string.Equals(room.SessionId, recoverySessionId, StringComparison.Ordinal))
+            if (!string.IsNullOrWhiteSpace(room.SessionId) &&
+                !string.Equals(room.SessionId, recoverySessionId ?? string.Empty, StringComparison.Ordinal))
             {
                 message = "Open your original personal save and reconnect to this server.";
                 return false;

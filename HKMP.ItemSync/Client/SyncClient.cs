@@ -1786,6 +1786,9 @@ namespace HkmpItemSync.Client
             CancelHostLookup();
             var previous = CurrentRoom;
             var previousCheckpointKey = CheckpointKey();
+            var ownerChanged = previous != null && previous.IsInRoom &&
+                string.Equals(previous.RoomId, room.RoomId, StringComparison.Ordinal) &&
+                previous.OwnerId != room.OwnerId;
             if (_pendingRecoveryRoomConfirmation)
             {
                 if (!room.IsInRoom)
@@ -1887,6 +1890,7 @@ namespace HkmpItemSync.Client
             var sessionChanged = previous == null || !previous.IsInRoom ||
                 !string.Equals(previous.RoomId, room.RoomId, StringComparison.Ordinal) ||
                 !string.Equals(previous.SessionId, room.SessionId, StringComparison.Ordinal);
+            var ownerHandoffDuringSession = ownerChanged && !sessionChanged && room.Status == RoomStatus.Running;
             var groupChanged = !sessionChanged && previousCheckpointKey.Length > 0 &&
                 !string.Equals(previousCheckpointKey, CheckpointKeyFor(room), StringComparison.Ordinal);
             if (_pendingBaselineRequest != null &&
@@ -1914,9 +1918,19 @@ namespace HkmpItemSync.Client
                 WorldStates.ResetSession();
                 _snapshotPending = room.Status == RoomStatus.Starting || room.Status == RoomStatus.Running;
             }
-            else if (room.SnapshotPending)
+            else if (room.SnapshotPending || ownerHandoffDuringSession)
             {
                 _snapshotPending = true;
+                if (ownerHandoffDuringSession)
+                {
+                    _pendingSnapshot = null;
+                    _snapshotTransfer = null;
+                    _bufferedEvents.Clear();
+                    _nextSnapshotRequestTime = 0f;
+                    ItemSyncDiagnostics.Record("ROOM.CLIENT", "OWNER_HANDOFF_SNAPSHOT_REQUIRED",
+                        "room=" + room.RoomId + "; previousOwner=" + previous.OwnerId +
+                        "; newOwner=" + room.OwnerId + "; session=" + (room.SessionId ?? string.Empty));
+                }
             }
             else if (room.Status != RoomStatus.Running && room.Status != RoomStatus.Starting)
             {
@@ -1975,6 +1989,8 @@ namespace HkmpItemSync.Client
             UnityEngine.PlayerPrefs.SetString(LastRoomCodeKey, room.RoomCode ?? string.Empty);
             UnityEngine.PlayerPrefs.Save();
             StateChanged?.Invoke();
+            if (ownerHandoffDuringSession)
+                RequestSnapshot();
             if (restartSaveTransfer && !HasPendingSaveImport && _saveArchiveTransfer == null)
                 SendRefresh(room.RoomCode);
             if (HasPendingSaveImport && room.Settings != null &&
