@@ -1,0 +1,2530 @@
+[
+  {
+    "location": "Lurien",
+    "item": "Lurien"
+  },
+  {
+    "location": "Monomon",
+    "item": "Monomon"
+  },
+  {
+    "location": "Herrah",
+    "item": "Herrah"
+  },
+  {
+    "location": "World_Sense",
+    "item": "World_Sense"
+  },
+  {
+    "location": "Mothwing_Cloak",
+    "item": "Mothwing_Cloak"
+  },
+  {
+    "location": "Mantis_Claw",
+    "item": "Mantis_Claw"
+  },
+  {
+    "location": "Crystal_Heart",
+    "item": "Crystal_Heart"
+  },
+  {
+    "location": "Monarch_Wings",
+    "item": "Monarch_Wings"
+  },
+  {
+    "location": "Shade_Cloak",
+    "item": "Shade_Cloak"
+  },
+  {
+    "location": "Isma's_Tear",
+    "item": "Isma's_Tear"
+  },
+  {
+    "location": "Dream_Nail",
+    "item": "Dream_Nail"
+  },
+  {
+    "location": "Seer",
+    "item": "Dream_Gate"
+  },
+  {
+    "location": "Seer",
+    "item": "Awoken_Dream_Nail"
+  },
+  {
+    "location": "Vengeful_Spirit",
+    "item": "Vengeful_Spirit"
+  },
+  {
+    "location": "Shade_Soul",
+    "item": "Shade_Soul"
+  },
+  {
+    "location": "Desolate_Dive",
+    "item": "Desolate_Dive"
+  },
+  {
+    "location": "Descending_Dark",
+    "item": "Descending_Dark"
+  },
+  {
+    "location": "Howling_Wraiths",
+    "item": "Howling_Wraiths"
+  },
+  {
+    "location": "Abyss_Shriek",
+    "item": "Abyss_Shriek"
+  },
+  {
+    "location": "Cyclone_Slash",
+    "item": "Cyclone_Slash"
+  },
+  {
+    "location": "Dash_Slash",
+    "item": "Dash_Slash"
+  },
+  {
+    "location": "Great_Slash",
+    "item": "Great_Slash"
+  },
+  {
+    "location": "Start",
+    "item": "Focus"
+  },
+  {
+    "location": "Start",
+    "item": "Swim"
+  },
+  {
+    "location": "Grubfather",
+    "item": "Grubsong"
+  },
+  {
+    "location": "Baldur_Shell",
+    "item": "Baldur_Shell"
+  },
+  {
+    "location": "Fury_of_the_Fallen",
+    "item": "Fury_of_the_Fallen"
+  },
+  {
+    "location": "Lifeblood_Core",
+    "item": "Lifeblood_Core"
+  },
+  {
+    "location": "Defender's_Crest",
+    "item": "Defender's_Crest"
+  },
+  {
+    "location": "Flukenest",
+    "item": "Flukenest"
+  },
+  {
+    "location": "Thorns_of_Agony",
+    "item": "Thorns_of_Agony"
+  },
+  {
+    "location": "Mark_of_Pride",
+    "item": "Mark_of_Pride"
+  },
+  {
+    "location": "Sharp_Shadow",
+    "item": "Sharp_Shadow"
+  },
+  {
+    "location": "Spore_Shroom",
+    "item": "Spore_Shroom"
+  },
+  {
+    "location": "Soul_Catcher",
+    "item": "Soul_Catcher"
+  },
+  {
+    "location": "Soul_Eater",
+    "item": "Soul_Eater"
+  },
+  {
+    "location": "Glowing_Womb",
+    "item": "Glowing_Womb"
+  },
+  {
+    "location": "Nailmaster's_Glory",
+    "item": "Nailmaster's_Glory"
+  },
+  {
+    "location": "Joni's_Blessing",
+    "item": "Joni's_Blessing"
+  },
+  {
+    "location": "Shape_of_Unn",
+    "item": "Shape_of_Unn"
+  },
+  {
+    "location": "Hiveblood",
+    "item": "Hiveblood"
+  },
+  {
+    "location": "Seer",
+    "item": "Dream_Wielder"
+  },
+  {
+    "location": "Dashmaster",
+    "item": "Dashmaster"
+  },
+  {
+    "location": "Quick_Slash",
+    "item": "Quick_Slash"
+  },
+  {
+    "location": "Spell_Twister",
+    "item": "Spell_Twister"
+  },
+  {
+    "location": "Deep_Focus",
+    "item": "Deep_Focus"
+  },
+  {
+    "location": "Grubfather",
+    "item": "Grubberfly's_Elegy"
+  },
+  {
+    "location": "Queen_Fragment",
+    "item": "Queen_Fragment"
+  },
+  {
+    "location": "King_Fragment",
+    "item": "King_Fragment"
+  },
+  {
+    "location": "Void_Heart",
+    "item": "Void_Heart"
+  },
+  {
+    "location": "Dreamshield",
+    "item": "Dreamshield"
+  },
+  {
+    "location": "Weaversong",
+    "item": "Weaversong"
+  },
+  {
+    "location": "Grimmchild",
+    "item": "Grimmchild1"
+  },
+  {
+    "location": "Sly",
+    "item": "Gathering_Swarm"
+  },
+  {
+    "location": "Sly",
+    "item": "Stalwart_Shell"
+  },
+  {
+    "location": "Sly_(Key)",
+    "item": "Heavy_Blow"
+  },
+  {
+    "location": "Sly_(Key)",
+    "item": "Sprintmaster"
+  },
+  {
+    "location": "Iselda",
+    "item": "Wayward_Compass"
+  },
+  {
+    "location": "Salubra",
+    "item": "Lifeblood_Heart"
+  },
+  {
+    "location": "Salubra",
+    "item": "Longnail"
+  },
+  {
+    "location": "Salubra",
+    "item": "Steady_Body"
+  },
+  {
+    "location": "Salubra",
+    "item": "Shaman_Stone"
+  },
+  {
+    "location": "Salubra",
+    "item": "Quick_Focus"
+  },
+  {
+    "location": "Leg_Eater",
+    "item": "Fragile_Heart"
+  },
+  {
+    "location": "Leg_Eater",
+    "item": "Fragile_Greed"
+  },
+  {
+    "location": "Leg_Eater",
+    "item": "Fragile_Strength"
+  },
+  {
+    "location": "Unbreakable_Heart",
+    "item": "Unbreakable_Heart"
+  },
+  {
+    "location": "Unbreakable_Greed",
+    "item": "Unbreakable_Greed"
+  },
+  {
+    "location": "Unbreakable_Strength",
+    "item": "Unbreakable_Strength"
+  },
+  {
+    "location": "City_Crest",
+    "item": "City_Crest"
+  },
+  {
+    "location": "Tram_Pass",
+    "item": "Tram_Pass"
+  },
+  {
+    "location": "Simple_Key-Basin",
+    "item": "Simple_Key"
+  },
+  {
+    "location": "Simple_Key-City",
+    "item": "Simple_Key"
+  },
+  {
+    "location": "Simple_Key-Lurker",
+    "item": "Simple_Key"
+  },
+  {
+    "location": "Shopkeeper's_Key",
+    "item": "Shopkeeper's_Key"
+  },
+  {
+    "location": "Love_Key",
+    "item": "Love_Key"
+  },
+  {
+    "location": "King's_Brand",
+    "item": "King's_Brand"
+  },
+  {
+    "location": "Godtuner",
+    "item": "Godtuner"
+  },
+  {
+    "location": "Collector's_Map",
+    "item": "Collector's_Map"
+  },
+  {
+    "location": "Sly",
+    "item": "Lumafly_Lantern"
+  },
+  {
+    "location": "Sly",
+    "item": "Simple_Key"
+  },
+  {
+    "location": "Sly_(Key)",
+    "item": "Elegant_Key"
+  },
+  {
+    "location": "Seer",
+    "item": "Mask_Shard"
+  },
+  {
+    "location": "Grubfather",
+    "item": "Mask_Shard"
+  },
+  {
+    "location": "Mask_Shard-Brooding_Mawlek",
+    "item": "Mask_Shard"
+  },
+  {
+    "location": "Mask_Shard-Crossroads_Goam",
+    "item": "Mask_Shard"
+  },
+  {
+    "location": "Mask_Shard-Stone_Sanctuary",
+    "item": "Mask_Shard"
+  },
+  {
+    "location": "Mask_Shard-Queen's_Station",
+    "item": "Mask_Shard"
+  },
+  {
+    "location": "Mask_Shard-Deepnest",
+    "item": "Mask_Shard"
+  },
+  {
+    "location": "Mask_Shard-Waterways",
+    "item": "Mask_Shard"
+  },
+  {
+    "location": "Mask_Shard-Enraged_Guardian",
+    "item": "Mask_Shard"
+  },
+  {
+    "location": "Mask_Shard-Hive",
+    "item": "Mask_Shard"
+  },
+  {
+    "location": "Mask_Shard-Grey_Mourner",
+    "item": "Mask_Shard"
+  },
+  {
+    "location": "Mask_Shard-Bretta",
+    "item": "Mask_Shard"
+  },
+  {
+    "location": "Sly",
+    "item": "Mask_Shard"
+  },
+  {
+    "location": "Sly_(Key)",
+    "item": "Mask_Shard"
+  },
+  {
+    "location": "Seer",
+    "item": "Vessel_Fragment"
+  },
+  {
+    "location": "Vessel_Fragment-Greenpath",
+    "item": "Vessel_Fragment"
+  },
+  {
+    "location": "Vessel_Fragment-City",
+    "item": "Vessel_Fragment"
+  },
+  {
+    "location": "Vessel_Fragment-Crossroads",
+    "item": "Vessel_Fragment"
+  },
+  {
+    "location": "Vessel_Fragment-Basin",
+    "item": "Vessel_Fragment"
+  },
+  {
+    "location": "Vessel_Fragment-Deepnest",
+    "item": "Vessel_Fragment"
+  },
+  {
+    "location": "Vessel_Fragment-Stag_Nest",
+    "item": "Vessel_Fragment"
+  },
+  {
+    "location": "Sly",
+    "item": "Vessel_Fragment"
+  },
+  {
+    "location": "Sly_(Key)",
+    "item": "Vessel_Fragment"
+  },
+  {
+    "location": "Charm_Notch-Shrumal_Ogres",
+    "item": "Charm_Notch"
+  },
+  {
+    "location": "Charm_Notch-Fog_Canyon",
+    "item": "Charm_Notch"
+  },
+  {
+    "location": "Charm_Notch-Colosseum",
+    "item": "Charm_Notch"
+  },
+  {
+    "location": "Charm_Notch-Grimm",
+    "item": "Charm_Notch"
+  },
+  {
+    "location": "Salubra",
+    "item": "Charm_Notch"
+  },
+  {
+    "location": "Salubra",
+    "item": "Salubra's_Blessing"
+  },
+  {
+    "location": "Pale_Ore-Basin",
+    "item": "Pale_Ore"
+  },
+  {
+    "location": "Pale_Ore-Crystal_Peak",
+    "item": "Pale_Ore"
+  },
+  {
+    "location": "Pale_Ore-Nosk",
+    "item": "Pale_Ore"
+  },
+  {
+    "location": "Seer",
+    "item": "Pale_Ore"
+  },
+  {
+    "location": "Grubfather",
+    "item": "Pale_Ore"
+  },
+  {
+    "location": "Pale_Ore-Colosseum",
+    "item": "Pale_Ore"
+  },
+  {
+    "location": "Geo_Chest-False_Knight",
+    "item": "Geo_Chest-False_Knight"
+  },
+  {
+    "location": "Geo_Chest-Soul_Master",
+    "item": "Geo_Chest-Soul_Master"
+  },
+  {
+    "location": "Geo_Chest-Watcher_Knights",
+    "item": "Geo_Chest-Watcher_Knights"
+  },
+  {
+    "location": "Geo_Chest-Greenpath",
+    "item": "Geo_Chest-Greenpath"
+  },
+  {
+    "location": "Geo_Chest-Mantis_Lords",
+    "item": "Geo_Chest-Mantis_Lords"
+  },
+  {
+    "location": "Geo_Chest-Resting_Grounds",
+    "item": "Geo_Chest-Resting_Grounds"
+  },
+  {
+    "location": "Geo_Chest-Crystal_Peak",
+    "item": "Geo_Chest-Crystal_Peak"
+  },
+  {
+    "location": "Geo_Chest-Weavers_Den",
+    "item": "Geo_Chest-Weavers_Den"
+  },
+  {
+    "location": "Geo_Chest-Junk_Pit_1",
+    "item": "Geo_Chest-Junk_Pit_1"
+  },
+  {
+    "location": "Geo_Chest-Junk_Pit_2",
+    "item": "Geo_Chest-Junk_Pit_2"
+  },
+  {
+    "location": "Geo_Chest-Junk_Pit_3",
+    "item": "Geo_Chest-Junk_Pit_3"
+  },
+  {
+    "location": "Geo_Chest-Junk_Pit_5",
+    "item": "Geo_Chest-Junk_Pit_5"
+  },
+  {
+    "location": "Lumafly_Escape-Junk_Pit_Chest_4",
+    "item": "Lumafly_Escape"
+  },
+  {
+    "location": "Grubfather",
+    "item": "Rancid_Egg"
+  },
+  {
+    "location": "Rancid_Egg-Sheo",
+    "item": "Rancid_Egg"
+  },
+  {
+    "location": "Rancid_Egg-Fungal_Core",
+    "item": "Rancid_Egg"
+  },
+  {
+    "location": "Rancid_Egg-Queen's_Gardens",
+    "item": "Rancid_Egg"
+  },
+  {
+    "location": "Rancid_Egg-Blue_Lake",
+    "item": "Rancid_Egg"
+  },
+  {
+    "location": "Rancid_Egg-Crystal_Peak_Dive_Entrance",
+    "item": "Rancid_Egg"
+  },
+  {
+    "location": "Rancid_Egg-Crystal_Peak_Dark_Room",
+    "item": "Rancid_Egg"
+  },
+  {
+    "location": "Rancid_Egg-Crystal_Peak_Tall_Room",
+    "item": "Rancid_Egg"
+  },
+  {
+    "location": "Rancid_Egg-City_of_Tears_Left",
+    "item": "Rancid_Egg"
+  },
+  {
+    "location": "Rancid_Egg-City_of_Tears_Pleasure_House",
+    "item": "Rancid_Egg"
+  },
+  {
+    "location": "Rancid_Egg-Beast's_Den",
+    "item": "Rancid_Egg"
+  },
+  {
+    "location": "Rancid_Egg-Dark_Deepnest",
+    "item": "Rancid_Egg"
+  },
+  {
+    "location": "Rancid_Egg-Weaver's_Den",
+    "item": "Rancid_Egg"
+  },
+  {
+    "location": "Rancid_Egg-Near_Quick_Slash",
+    "item": "Rancid_Egg"
+  },
+  {
+    "location": "Rancid_Egg-Upper_Kingdom's_Edge",
+    "item": "Rancid_Egg"
+  },
+  {
+    "location": "Rancid_Egg-Waterways_East",
+    "item": "Rancid_Egg"
+  },
+  {
+    "location": "Rancid_Egg-Waterways_Main",
+    "item": "Rancid_Egg"
+  },
+  {
+    "location": "Rancid_Egg-Waterways_West_Bluggsac",
+    "item": "Rancid_Egg"
+  },
+  {
+    "location": "Rancid_Egg-Waterways_West_Pickup",
+    "item": "Rancid_Egg"
+  },
+  {
+    "location": "Rancid_Egg-Tuk_Defender's_Crest",
+    "item": "Rancid_Egg"
+  },
+  {
+    "location": "Sly",
+    "item": "Rancid_Egg"
+  },
+  {
+    "location": "Wanderer's_Journal-Cliffs",
+    "item": "Wanderer's_Journal"
+  },
+  {
+    "location": "Wanderer's_Journal-Greenpath_Stag",
+    "item": "Wanderer's_Journal"
+  },
+  {
+    "location": "Wanderer's_Journal-Greenpath_Lower",
+    "item": "Wanderer's_Journal"
+  },
+  {
+    "location": "Wanderer's_Journal-Fungal_Wastes_Thorns_Gauntlet",
+    "item": "Wanderer's_Journal"
+  },
+  {
+    "location": "Wanderer's_Journal-Above_Mantis_Village",
+    "item": "Wanderer's_Journal"
+  },
+  {
+    "location": "Wanderer's_Journal-Crystal_Peak_Crawlers",
+    "item": "Wanderer's_Journal"
+  },
+  {
+    "location": "Wanderer's_Journal-Resting_Grounds_Catacombs",
+    "item": "Wanderer's_Journal"
+  },
+  {
+    "location": "Wanderer's_Journal-King's_Station",
+    "item": "Wanderer's_Journal"
+  },
+  {
+    "location": "Wanderer's_Journal-Pleasure_House",
+    "item": "Wanderer's_Journal"
+  },
+  {
+    "location": "Wanderer's_Journal-City_Storerooms",
+    "item": "Wanderer's_Journal"
+  },
+  {
+    "location": "Wanderer's_Journal-Ancient_Basin",
+    "item": "Wanderer's_Journal"
+  },
+  {
+    "location": "Wanderer's_Journal-Kingdom's_Edge_Entrance",
+    "item": "Wanderer's_Journal"
+  },
+  {
+    "location": "Wanderer's_Journal-Kingdom's_Edge_Camp",
+    "item": "Wanderer's_Journal"
+  },
+  {
+    "location": "Wanderer's_Journal-Kingdom's_Edge_Requires_Dive",
+    "item": "Wanderer's_Journal"
+  },
+  {
+    "location": "Hallownest_Seal-Crossroads_Well",
+    "item": "Hallownest_Seal"
+  },
+  {
+    "location": "Grubfather",
+    "item": "Hallownest_Seal"
+  },
+  {
+    "location": "Hallownest_Seal-Greenpath",
+    "item": "Hallownest_Seal"
+  },
+  {
+    "location": "Hallownest_Seal-Fog_Canyon_West",
+    "item": "Hallownest_Seal"
+  },
+  {
+    "location": "Hallownest_Seal-Fog_Canyon_East",
+    "item": "Hallownest_Seal"
+  },
+  {
+    "location": "Hallownest_Seal-Queen's_Station",
+    "item": "Hallownest_Seal"
+  },
+  {
+    "location": "Hallownest_Seal-Fungal_Wastes_Sporgs",
+    "item": "Hallownest_Seal"
+  },
+  {
+    "location": "Hallownest_Seal-Mantis_Lords",
+    "item": "Hallownest_Seal"
+  },
+  {
+    "location": "Seer",
+    "item": "Hallownest_Seal"
+  },
+  {
+    "location": "Hallownest_Seal-Resting_Grounds_Catacombs",
+    "item": "Hallownest_Seal"
+  },
+  {
+    "location": "Hallownest_Seal-King's_Station",
+    "item": "Hallownest_Seal"
+  },
+  {
+    "location": "Hallownest_Seal-City_Rafters",
+    "item": "Hallownest_Seal"
+  },
+  {
+    "location": "Hallownest_Seal-Soul_Sanctum",
+    "item": "Hallownest_Seal"
+  },
+  {
+    "location": "Hallownest_Seal-Watcher_Knight",
+    "item": "Hallownest_Seal"
+  },
+  {
+    "location": "Hallownest_Seal-Deepnest_By_Mantis_Lords",
+    "item": "Hallownest_Seal"
+  },
+  {
+    "location": "Hallownest_Seal-Beast's_Den",
+    "item": "Hallownest_Seal"
+  },
+  {
+    "location": "Hallownest_Seal-Queen's_Gardens",
+    "item": "Hallownest_Seal"
+  },
+  {
+    "location": "Grubfather",
+    "item": "King's_Idol"
+  },
+  {
+    "location": "King's_Idol-Cliffs",
+    "item": "King's_Idol"
+  },
+  {
+    "location": "King's_Idol-Crystal_Peak",
+    "item": "King's_Idol"
+  },
+  {
+    "location": "King's_Idol-Glade_of_Hope",
+    "item": "King's_Idol"
+  },
+  {
+    "location": "King's_Idol-Dung_Defender",
+    "item": "King's_Idol"
+  },
+  {
+    "location": "King's_Idol-Great_Hopper",
+    "item": "King's_Idol"
+  },
+  {
+    "location": "King's_Idol-Pale_Lurker",
+    "item": "King's_Idol"
+  },
+  {
+    "location": "King's_Idol-Deepnest",
+    "item": "King's_Idol"
+  },
+  {
+    "location": "Seer",
+    "item": "Arcane_Egg"
+  },
+  {
+    "location": "Arcane_Egg-Lifeblood_Core",
+    "item": "Arcane_Egg"
+  },
+  {
+    "location": "Arcane_Egg-Shade_Cloak",
+    "item": "Arcane_Egg"
+  },
+  {
+    "location": "Arcane_Egg-Birthplace",
+    "item": "Arcane_Egg"
+  },
+  {
+    "location": "Whispering_Root-Crossroads",
+    "item": "Whispering_Root-Crossroads"
+  },
+  {
+    "location": "Whispering_Root-Greenpath",
+    "item": "Whispering_Root-Greenpath"
+  },
+  {
+    "location": "Whispering_Root-Leg_Eater",
+    "item": "Whispering_Root-Leg_Eater"
+  },
+  {
+    "location": "Whispering_Root-Mantis_Village",
+    "item": "Whispering_Root-Mantis_Village"
+  },
+  {
+    "location": "Whispering_Root-Deepnest",
+    "item": "Whispering_Root-Deepnest"
+  },
+  {
+    "location": "Whispering_Root-Queens_Gardens",
+    "item": "Whispering_Root-Queens_Gardens"
+  },
+  {
+    "location": "Whispering_Root-Kingdoms_Edge",
+    "item": "Whispering_Root-Kingdoms_Edge"
+  },
+  {
+    "location": "Whispering_Root-Waterways",
+    "item": "Whispering_Root-Waterways"
+  },
+  {
+    "location": "Whispering_Root-City",
+    "item": "Whispering_Root-City"
+  },
+  {
+    "location": "Whispering_Root-Resting_Grounds",
+    "item": "Whispering_Root-Resting_Grounds"
+  },
+  {
+    "location": "Whispering_Root-Spirits_Glade",
+    "item": "Whispering_Root-Spirits_Glade"
+  },
+  {
+    "location": "Whispering_Root-Crystal_Peak",
+    "item": "Whispering_Root-Crystal_Peak"
+  },
+  {
+    "location": "Whispering_Root-Howling_Cliffs",
+    "item": "Whispering_Root-Howling_Cliffs"
+  },
+  {
+    "location": "Whispering_Root-Ancestral_Mound",
+    "item": "Whispering_Root-Ancestral_Mound"
+  },
+  {
+    "location": "Whispering_Root-Hive",
+    "item": "Whispering_Root-Hive"
+  },
+  {
+    "location": "Boss_Essence-Elder_Hu",
+    "item": "Boss_Essence-Elder_Hu"
+  },
+  {
+    "location": "Boss_Essence-Xero",
+    "item": "Boss_Essence-Xero"
+  },
+  {
+    "location": "Boss_Essence-Gorb",
+    "item": "Boss_Essence-Gorb"
+  },
+  {
+    "location": "Boss_Essence-Marmu",
+    "item": "Boss_Essence-Marmu"
+  },
+  {
+    "location": "Boss_Essence-No_Eyes",
+    "item": "Boss_Essence-No_Eyes"
+  },
+  {
+    "location": "Boss_Essence-Galien",
+    "item": "Boss_Essence-Galien"
+  },
+  {
+    "location": "Boss_Essence-Markoth",
+    "item": "Boss_Essence-Markoth"
+  },
+  {
+    "location": "Boss_Essence-Failed_Champion",
+    "item": "Boss_Essence-Failed_Champion"
+  },
+  {
+    "location": "Boss_Essence-Soul_Tyrant",
+    "item": "Boss_Essence-Soul_Tyrant"
+  },
+  {
+    "location": "Boss_Essence-Lost_Kin",
+    "item": "Boss_Essence-Lost_Kin"
+  },
+  {
+    "location": "Boss_Essence-White_Defender",
+    "item": "Boss_Essence-White_Defender"
+  },
+  {
+    "location": "Boss_Essence-Grey_Prince_Zote",
+    "item": "Boss_Essence-Grey_Prince_Zote"
+  },
+  {
+    "location": "Grub-Crossroads_Acid",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Crossroads_Center",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Crossroads_Stag",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Crossroads_Spike",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Crossroads_Guarded",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Greenpath_Cornifer",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Greenpath_Journal",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Greenpath_MMC",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Greenpath_Stag",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Fog_Canyon",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Fungal_Bouncy",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Fungal_Spore_Shroom",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Deepnest_Mimic",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Deepnest_Nosk",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Deepnest_Spike",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Dark_Deepnest",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Beast's_Den",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Kingdom's_Edge_Oro",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Kingdom's_Edge_Camp",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Hive_External",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Hive_Internal",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Basin_Requires_Wings",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Basin_Requires_Dive",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Waterways_Main",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Isma's_Grove",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Waterways_Requires_Tram",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-City_of_Tears_Left",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Soul_Sanctum",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Watcher's_Spire",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-City_of_Tears_Guarded",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-King's_Station",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Resting_Grounds",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Crystal_Peak_Below_Chest",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Crystallized_Mound",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Crystal_Peak_Spike",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Crystal_Peak_Mimic",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Crystal_Peak_Crushers",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Crystal_Heart",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Hallownest_Crown",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Howling_Cliffs",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Queen's_Gardens_Stag",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Queen's_Gardens_Marmu",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Queen's_Gardens_Top",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Collector_1",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Collector_2",
+    "item": "Grub"
+  },
+  {
+    "location": "Grub-Collector_3",
+    "item": "Grub"
+  },
+  {
+    "location": "Mimic_Grub-Deepnest_1",
+    "item": "Mimic_Grub"
+  },
+  {
+    "location": "Mimic_Grub-Deepnest_2",
+    "item": "Mimic_Grub"
+  },
+  {
+    "location": "Mimic_Grub-Deepnest_3",
+    "item": "Mimic_Grub"
+  },
+  {
+    "location": "Mimic_Grub-Crystal_Peak",
+    "item": "Mimic_Grub"
+  },
+  {
+    "location": "Crossroads_Map",
+    "item": "Crossroads_Map"
+  },
+  {
+    "location": "Greenpath_Map",
+    "item": "Greenpath_Map"
+  },
+  {
+    "location": "Fog_Canyon_Map",
+    "item": "Fog_Canyon_Map"
+  },
+  {
+    "location": "Fungal_Wastes_Map",
+    "item": "Fungal_Wastes_Map"
+  },
+  {
+    "location": "Deepnest_Map-Upper",
+    "item": "Deepnest_Map"
+  },
+  {
+    "location": "Deepnest_Map-Right",
+    "item": "Deepnest_Map"
+  },
+  {
+    "location": "Ancient_Basin_Map",
+    "item": "Ancient_Basin_Map"
+  },
+  {
+    "location": "Kingdom's_Edge_Map",
+    "item": "Kingdom's_Edge_Map"
+  },
+  {
+    "location": "City_of_Tears_Map",
+    "item": "City_of_Tears_Map"
+  },
+  {
+    "location": "Royal_Waterways_Map",
+    "item": "Royal_Waterways_Map"
+  },
+  {
+    "location": "Howling_Cliffs_Map",
+    "item": "Howling_Cliffs_Map"
+  },
+  {
+    "location": "Crystal_Peak_Map",
+    "item": "Crystal_Peak_Map"
+  },
+  {
+    "location": "Queen's_Gardens_Map",
+    "item": "Queen's_Gardens_Map"
+  },
+  {
+    "location": "Resting_Grounds_Map",
+    "item": "Resting_Grounds_Map"
+  },
+  {
+    "location": "Iselda",
+    "item": "Quill"
+  },
+  {
+    "location": "Dirtmouth_Stag",
+    "item": "Dirtmouth_Stag"
+  },
+  {
+    "location": "Crossroads_Stag",
+    "item": "Crossroads_Stag"
+  },
+  {
+    "location": "Greenpath_Stag",
+    "item": "Greenpath_Stag"
+  },
+  {
+    "location": "Queen's_Station_Stag",
+    "item": "Queen's_Station_Stag"
+  },
+  {
+    "location": "Queen's_Gardens_Stag",
+    "item": "Queen's_Gardens_Stag"
+  },
+  {
+    "location": "City_Storerooms_Stag",
+    "item": "City_Storerooms_Stag"
+  },
+  {
+    "location": "King's_Station_Stag",
+    "item": "King's_Station_Stag"
+  },
+  {
+    "location": "Resting_Grounds_Stag",
+    "item": "Resting_Grounds_Stag"
+  },
+  {
+    "location": "Distant_Village_Stag",
+    "item": "Distant_Village_Stag"
+  },
+  {
+    "location": "Hidden_Station_Stag",
+    "item": "Hidden_Station_Stag"
+  },
+  {
+    "location": "Stag_Nest_Stag",
+    "item": "Stag_Nest_Stag"
+  },
+  {
+    "location": "Lifeblood_Cocoon-King's_Pass",
+    "item": "Lifeblood_Cocoon_Small"
+  },
+  {
+    "location": "Lifeblood_Cocoon-Ancestral_Mound",
+    "item": "Lifeblood_Cocoon_Small"
+  },
+  {
+    "location": "Lifeblood_Cocoon-Greenpath",
+    "item": "Lifeblood_Cocoon_Small"
+  },
+  {
+    "location": "Lifeblood_Cocoon-Fog_Canyon_West",
+    "item": "Lifeblood_Cocoon_Large"
+  },
+  {
+    "location": "Lifeblood_Cocoon-Mantis_Village",
+    "item": "Lifeblood_Cocoon_Small"
+  },
+  {
+    "location": "Lifeblood_Cocoon-Failed_Tramway",
+    "item": "Lifeblood_Cocoon_Small"
+  },
+  {
+    "location": "Lifeblood_Cocoon-Galien",
+    "item": "Lifeblood_Cocoon_Large"
+  },
+  {
+    "location": "Lifeblood_Cocoon-Kingdom's_Edge",
+    "item": "Lifeblood_Cocoon_Large"
+  },
+  {
+    "location": "Grimmkin_Flame-City_Storerooms",
+    "item": "Grimmkin_Flame"
+  },
+  {
+    "location": "Grimmkin_Flame-Greenpath",
+    "item": "Grimmkin_Flame"
+  },
+  {
+    "location": "Grimmkin_Flame-Crystal_Peak",
+    "item": "Grimmkin_Flame"
+  },
+  {
+    "location": "Grimmkin_Flame-King's_Pass",
+    "item": "Grimmkin_Flame"
+  },
+  {
+    "location": "Grimmkin_Flame-Resting_Grounds",
+    "item": "Grimmkin_Flame"
+  },
+  {
+    "location": "Grimmkin_Flame-Kingdom's_Edge",
+    "item": "Grimmkin_Flame"
+  },
+  {
+    "location": "Grimmkin_Flame-Fungal_Core",
+    "item": "Grimmkin_Flame"
+  },
+  {
+    "location": "Grimmkin_Flame-Ancient_Basin",
+    "item": "Grimmkin_Flame"
+  },
+  {
+    "location": "Grimmkin_Flame-Hive",
+    "item": "Grimmkin_Flame"
+  },
+  {
+    "location": "Grimmkin_Flame-Brumm",
+    "item": "Grimmkin_Flame"
+  },
+  {
+    "location": "Hunter's_Journal",
+    "item": "Hunter's_Journal"
+  },
+  {
+    "location": "Journal_Entry-Void_Tendrils",
+    "item": "Journal_Entry-Void_Tendrils"
+  },
+  {
+    "location": "Journal_Entry-Charged_Lumafly",
+    "item": "Journal_Entry-Charged_Lumafly"
+  },
+  {
+    "location": "Journal_Entry-Goam",
+    "item": "Journal_Entry-Goam"
+  },
+  {
+    "location": "Journal_Entry-Garpede",
+    "item": "Journal_Entry-Garpede"
+  },
+  {
+    "location": "Journal_Entry-Seal_of_Binding",
+    "item": "Journal_Entry-Seal_of_Binding"
+  },
+  {
+    "location": "Start",
+    "item": "Leftslash"
+  },
+  {
+    "location": "Start",
+    "item": "Rightslash"
+  },
+  {
+    "location": "Start",
+    "item": "Upslash"
+  },
+  {
+    "location": "Start",
+    "item": "Downslash"
+  },
+  {
+    "location": "Geo_Rock-Broken_Elevator_1",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Broken_Elevator_2",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Broken_Elevator_3",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Broken_Bridge_Upper",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Broken_Bridge_Lower",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Broken_Bridge_Lower_Dupe",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Abyss_1",
+    "item": "Geo_Rock-Abyss"
+  },
+  {
+    "location": "Geo_Rock-Abyss_2",
+    "item": "Geo_Rock-Abyss"
+  },
+  {
+    "location": "Geo_Rock-Abyss_3",
+    "item": "Geo_Rock-Abyss"
+  },
+  {
+    "location": "Geo_Rock-Basin_Tunnel",
+    "item": "Geo_Rock-Abyss"
+  },
+  {
+    "location": "Geo_Rock-Basin_Grub",
+    "item": "Geo_Rock-Abyss"
+  },
+  {
+    "location": "Geo_Rock-Basin_Before_Broken_Vessel",
+    "item": "Geo_Rock-Abyss"
+  },
+  {
+    "location": "Geo_Rock-Cliffs_Main_1",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Cliffs_Main_2",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Cliffs_Main_3",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Cliffs_Main_4",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Below_Gorb_Dupe",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Below_Gorb",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Well",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Center_Grub",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Root",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Root_Dupe_1",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Root_Dupe_2",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Aspid_Arena",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Aspid_Arena_Dupe_1",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Aspid_Arena_Dupe_2",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Aspid_Arena_Hidden",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Above_False_Knight",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Before_Acid_Grub",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Below_Goam_Mask_Shard",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_After_Goam_Mask_Shard",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Above_Lever",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Before_Fungal",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Before_Fungal_Dupe_1",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Before_Fungal_Dupe_2",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Before_Shops",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Before_Glowing_Womb",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Above_Tram",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Above_Mawlek",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Vessel_Fragment",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Goam_Alcove",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Goam_Damage_Boost",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Tram",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Goam_Journal",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crossroads_Goam_Journal_Dupe",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Ancestral_Mound",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Ancestral_Mound_Dupe",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Ancestral_Mound_Tree",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Ancestral_Mound_Tree_Dupe",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Moss_Prophet",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Moss_Prophet_Dupe",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Deepnest_Below_Mimics",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Deepnest_Below_Mimics_Dupe",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Deepnest_Below_Spike_Grub",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Deepnest_Below_Spike_Grub_Dupe",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Deepnest_Spike_Grub_Right",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Deepnest_By_Mantis_Lords_Garpede_Pogo",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Deepnest_By_Mantis_Lords_Garpede_Pogo_Dupe",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Deepnest_By_Mantis_Lords_Requires_Claw_1",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Deepnest_By_Mantis_Lords_Requires_Claw_2",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Deepnest_By_Mantis_Lords_Requires_Claw_3",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Deepnest_Nosk_1",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Deepnest_Nosk_2",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Deepnest_Nosk_3",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Deepnest_Above_Galien",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Deepnest_Galien_Spike",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Deepnest_Garpede_1",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Deepnest_Garpede_2",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Dark_Deepnest_Above_Grub_1",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Dark_Deepnest_Above_Grub_2",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Dark_Deepnest_Bottom_Left",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Above_Mask_Maker_1",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Above_Mask_Maker_2",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Lower_Kingdom's_Edge_1",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Lower_Kingdom's_Edge_2",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Lower_Kingdom's_Edge_3",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Lower_Kingdom's_Edge_Dive",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Kingdom's_Edge_Below_Bardoon",
+    "item": "Geo_Rock-Outskirts"
+  },
+  {
+    "location": "Geo_Rock-Kingdom's_Edge_Oro_Far_Left",
+    "item": "Geo_Rock-Outskirts"
+  },
+  {
+    "location": "Geo_Rock-Kingdom's_Edge_Oro_Middle_Left",
+    "item": "Geo_Rock-Outskirts"
+  },
+  {
+    "location": "Geo_Rock-Kingdom's_Edge_Above_Root",
+    "item": "Geo_Rock-Outskirts"
+  },
+  {
+    "location": "Geo_Rock-Kingdom's_Edge_Above_Tower",
+    "item": "Geo_Rock-Outskirts"
+  },
+  {
+    "location": "Geo_Rock-Kingdom's_Edge_Below_Colosseum",
+    "item": "Geo_Rock-Outskirts"
+  },
+  {
+    "location": "Geo_Rock-Kingdom's_Edge_Above_420_Geo_Rock",
+    "item": "Geo_Rock-Outskirts"
+  },
+  {
+    "location": "Geo_Rock-Kingdom's_Edge_420_Geo_Rock",
+    "item": "Geo_Rock-Outskirts420"
+  },
+  {
+    "location": "Geo_Rock-Beast's_Den_Above_Trilobite",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Beast's_Den_Above_Trilobite_Dupe",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Beast's_Den_Below_Herrah",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Beast's_Den_Below_Egg",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Beast's_Den_Below_Egg_Dupe",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Beast's_Den_Bottom",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Beast's_Den_Bottom_Dupe",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Beast's_Den_After_Herrah",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_Entrance",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_Waterfall",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_Below_Skip_Squit",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_Skip_Squit",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_Second_Skip_Fool_Eater",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_Second_Skip_Fool_Eater_Dupe",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_Second_Skip_Lower",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_Below_Hornet",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_Above_Thorns",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_Hunter's_Journal",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_Acid_Bridge",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_After_MMC_Hidden",
+    "item": "Geo_Rock-GreenPath02"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_After_MMC",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_After_MMC_Dupe",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_Obbles_Fool_Eater",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_Moss_Knights",
+    "item": "Geo_Rock-GreenPath02"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_Moss_Knights_Dupe_1",
+    "item": "Geo_Rock-GreenPath02"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_Moss_Knights_Dupe_2",
+    "item": "Geo_Rock-GreenPath02"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_Below_Stag",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_Below_Stag_Fool_Eater",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Baldur_Shell_Top_Left",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Baldur_Shell_Alcove",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_MMC",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_Below_Toll",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_Toll_Hidden",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Greenpath_Toll_Hidden_Dupe",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Fungal_Below_Shrumal_Ogres",
+    "item": "Geo_Rock-Fung01"
+  },
+  {
+    "location": "Geo_Rock-Fungal_Above_Cloth",
+    "item": "Geo_Rock-Fung01"
+  },
+  {
+    "location": "Geo_Rock-Fungal_After_Cloth",
+    "item": "Geo_Rock-Fung01"
+  },
+  {
+    "location": "Geo_Rock-Fungal_Below_Pilgrim's_Way",
+    "item": "Geo_Rock-Fung01"
+  },
+  {
+    "location": "Geo_Rock-Fungal_Below_Pilgrim's_Way_Dupe",
+    "item": "Geo_Rock-Fung02"
+  },
+  {
+    "location": "Geo_Rock-Mantis_Outskirts_Guarded",
+    "item": "Geo_Rock-Fung01"
+  },
+  {
+    "location": "Geo_Rock-Mantis_Outskirts_Guarded_Dupe",
+    "item": "Geo_Rock-Fung02"
+  },
+  {
+    "location": "Geo_Rock-Mantis_Outskirts_Alcove",
+    "item": "Geo_Rock-Fung01"
+  },
+  {
+    "location": "Geo_Rock-Mantis_Village_After_Lever",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Mantis_Village_Above_Claw",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Mantis_Village_Above_Claw_Dupe",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Mantis_Village_Below_Lore",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Mantis_Village_Above_Lever",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Above_Mantis_Lords_1",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Above_Mantis_Lords_2",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Fungal_After_Bouncy_Grub",
+    "item": "Geo_Rock-Fung01"
+  },
+  {
+    "location": "Geo_Rock-Fungal_After_Bouncy_Grub_Dupe",
+    "item": "Geo_Rock-Fung02"
+  },
+  {
+    "location": "Geo_Rock-Fungal_Bouncy_Grub_Lever",
+    "item": "Geo_Rock-Fung02"
+  },
+  {
+    "location": "Geo_Rock-Fungal_After_Cornifer",
+    "item": "Geo_Rock-Fung01"
+  },
+  {
+    "location": "Geo_Rock-Fungal_Above_City_Entrance",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Deepnest_By_Mantis_Lords_1",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Deepnest_By_Mantis_Lords_2",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Deepnest_Lower_Cornifer",
+    "item": "Geo_Rock-Deepnest"
+  },
+  {
+    "location": "Geo_Rock-Fungal_Core_Entrance",
+    "item": "Geo_Rock-Fung01"
+  },
+  {
+    "location": "Geo_Rock-Fungal_Core_Hidden",
+    "item": "Geo_Rock-Fung01"
+  },
+  {
+    "location": "Geo_Rock-Fungal_Core_Above_Elder",
+    "item": "Geo_Rock-Fung01"
+  },
+  {
+    "location": "Geo_Rock-Queen's_Gardens_Acid_Entrance",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Queen's_Gardens_Below_Stag",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Fog_Canyon_East",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Love_Key",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Love_Key_Dupe",
+    "item": "Geo_Rock-GreenPath01"
+  },
+  {
+    "location": "Geo_Rock-Queen's_Gardens_Above_Marmu",
+    "item": "Geo_Rock-GreenPath02"
+  },
+  {
+    "location": "Geo_Rock-Pale_Lurker",
+    "item": "Geo_Rock-Outskirts"
+  },
+  {
+    "location": "Geo_Rock-Godhome_Pipeway",
+    "item": "Geo_Rock-City"
+  },
+  {
+    "location": "Geo_Rock-Hive_Entrance",
+    "item": "Geo_Rock-Hive"
+  },
+  {
+    "location": "Geo_Rock-Hive_Outside_Bench",
+    "item": "Geo_Rock-Hive"
+  },
+  {
+    "location": "Geo_Rock-Hive_Below_Root",
+    "item": "Geo_Rock-Hive"
+  },
+  {
+    "location": "Geo_Rock-Hive_After_Root",
+    "item": "Geo_Rock-Hive"
+  },
+  {
+    "location": "Geo_Rock-Hive_Below_Stash",
+    "item": "Geo_Rock-Hive"
+  },
+  {
+    "location": "Geo_Rock-Hive_Stash",
+    "item": "Geo_Rock-Hive"
+  },
+  {
+    "location": "Geo_Rock-Hive_Stash_Dupe",
+    "item": "Geo_Rock-Hive"
+  },
+  {
+    "location": "Geo_Rock-Hive_Below_Grub",
+    "item": "Geo_Rock-Hive"
+  },
+  {
+    "location": "Geo_Rock-Hive_Above_Mask",
+    "item": "Geo_Rock-Hive"
+  },
+  {
+    "location": "Geo_Rock-Crystal_Peak_Lower_Middle",
+    "item": "Geo_Rock-Mine"
+  },
+  {
+    "location": "Geo_Rock-Crystal_Peak_Lower_Conveyer_1",
+    "item": "Geo_Rock-Mine"
+  },
+  {
+    "location": "Geo_Rock-Crystal_Peak_Lower_Conveyer_2",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crystal_Peak_Before_Dark_Room",
+    "item": "Geo_Rock-Mine"
+  },
+  {
+    "location": "Geo_Rock-Crystal_Peak_Before_Dark_Room_Dupe",
+    "item": "Geo_Rock-Mine"
+  },
+  {
+    "location": "Geo_Rock-Crystal_Peak_Above_Spike_Grub",
+    "item": "Geo_Rock-Mine"
+  },
+  {
+    "location": "Geo_Rock-Crystal_Peak_Mimic_Grub",
+    "item": "Geo_Rock-Mine"
+  },
+  {
+    "location": "Geo_Rock-Crystal_Peak_Dive_Egg",
+    "item": "Geo_Rock-Mine"
+  },
+  {
+    "location": "Geo_Rock-Crystal_Peak_Dive_Egg_Dupe",
+    "item": "Geo_Rock-Mine"
+  },
+  {
+    "location": "Geo_Rock-Crystal_Peak_Conga_Line",
+    "item": "Geo_Rock-Mine"
+  },
+  {
+    "location": "Geo_Rock-Hallownest_Crown_Dive",
+    "item": "Geo_Rock-Mine"
+  },
+  {
+    "location": "Geo_Rock-Hallownest_Crown_Dive_Dupe",
+    "item": "Geo_Rock-Mine"
+  },
+  {
+    "location": "Geo_Rock-Hallownest_Crown_Hidden",
+    "item": "Geo_Rock-Mine"
+  },
+  {
+    "location": "Geo_Rock-Hallownest_Crown_Hidden_Dupe_1",
+    "item": "Geo_Rock-Mine"
+  },
+  {
+    "location": "Geo_Rock-Hallownest_Crown_Hidden_Dupe_2",
+    "item": "Geo_Rock-Mine"
+  },
+  {
+    "location": "Geo_Rock-Crystal_Peak_Before_Crystal_Heart",
+    "item": "Geo_Rock-Mine"
+  },
+  {
+    "location": "Geo_Rock-Crystal_Peak_Entrance",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crystal_Peak_Entrance_Dupe_1",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crystal_Peak_Entrance_Dupe_2",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Crystal_Peak_Above_Crushers_Lower",
+    "item": "Geo_Rock-Mine"
+  },
+  {
+    "location": "Geo_Rock-Crystal_Peak_Above_Crushers_Higher",
+    "item": "Geo_Rock-Mine"
+  },
+  {
+    "location": "Geo_Rock-Resting_Grounds_Catacombs_Grub",
+    "item": "Geo_Rock-Grave02"
+  },
+  {
+    "location": "Geo_Rock-Resting_Grounds_Catacombs_Left_Dupe",
+    "item": "Geo_Rock-Grave02"
+  },
+  {
+    "location": "Geo_Rock-Resting_Grounds_Catacombs_Left",
+    "item": "Geo_Rock-Grave01"
+  },
+  {
+    "location": "Geo_Rock-Overgrown_Mound",
+    "item": "Geo_Rock-GreenPath02"
+  },
+  {
+    "location": "Geo_Rock-Fluke_Hermit_Dupe",
+    "item": "Geo_Rock-Fung02"
+  },
+  {
+    "location": "Geo_Rock-Fluke_Hermit",
+    "item": "Geo_Rock-Fung01"
+  },
+  {
+    "location": "Geo_Rock-Pleasure_House",
+    "item": "Geo_Rock-City"
+  },
+  {
+    "location": "Geo_Rock-City_of_Tears_Quirrel",
+    "item": "Geo_Rock-City"
+  },
+  {
+    "location": "Geo_Rock-City_of_Tears_Lemm",
+    "item": "Geo_Rock-City"
+  },
+  {
+    "location": "Geo_Rock-City_of_Tears_Above_Lemm",
+    "item": "Geo_Rock-City"
+  },
+  {
+    "location": "Geo_Rock-Soul_Sanctum",
+    "item": "Geo_Rock-City"
+  },
+  {
+    "location": "Geo_Rock-Watcher's_Spire",
+    "item": "Geo_Rock-City"
+  },
+  {
+    "location": "Geo_Rock-Above_King's_Station",
+    "item": "Geo_Rock-City"
+  },
+  {
+    "location": "Geo_Rock-King's_Station",
+    "item": "Geo_Rock-City"
+  },
+  {
+    "location": "Geo_Rock-King's_Pass_Left",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-King's_Pass_Below_Fury",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-King's_Pass_Hidden",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-King's_Pass_Collapse",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-King's_Pass_Above_Fury",
+    "item": "Geo_Rock-Default"
+  },
+  {
+    "location": "Geo_Rock-Waterways_Tuk",
+    "item": "Geo_Rock-City"
+  },
+  {
+    "location": "Geo_Rock-Waterways_Tuk_Alcove",
+    "item": "Geo_Rock-City"
+  },
+  {
+    "location": "Geo_Rock-Waterways_Left",
+    "item": "Geo_Rock-City"
+  },
+  {
+    "location": "Geo_Rock-Waterways_East",
+    "item": "Geo_Rock-City"
+  },
+  {
+    "location": "Geo_Rock-Waterways_Flukemarm",
+    "item": "Geo_Rock-City"
+  },
+  {
+    "location": "Boss_Geo-Massive_Moss_Charger",
+    "item": "Boss_Geo-Massive_Moss_Charger"
+  },
+  {
+    "location": "Boss_Geo-Gorgeous_Husk",
+    "item": "Boss_Geo-Gorgeous_Husk"
+  },
+  {
+    "location": "Boss_Geo-Sanctum_Soul_Warrior",
+    "item": "Boss_Geo-Sanctum_Soul_Warrior"
+  },
+  {
+    "location": "Boss_Geo-Elegant_Soul_Warrior",
+    "item": "Boss_Geo-Elegant_Soul_Warrior"
+  },
+  {
+    "location": "Boss_Geo-Crystal_Guardian",
+    "item": "Boss_Geo-Crystal_Guardian"
+  },
+  {
+    "location": "Boss_Geo-Enraged_Guardian",
+    "item": "Boss_Geo-Enraged_Guardian"
+  },
+  {
+    "location": "Boss_Geo-Gruz_Mother",
+    "item": "Boss_Geo-Gruz_Mother"
+  },
+  {
+    "location": "Boss_Geo-Vengefly_King",
+    "item": "Boss_Geo-Vengefly_King"
+  },
+  {
+    "location": "Soul_Totem-Basin",
+    "item": "Soul_Totem-C"
+  },
+  {
+    "location": "Soul_Totem-Cliffs_Main",
+    "item": "Soul_Totem-B"
+  },
+  {
+    "location": "Soul_Totem-Cliffs_Gorb",
+    "item": "Soul_Totem-A"
+  },
+  {
+    "location": "Soul_Totem-Cliffs_Joni's",
+    "item": "Soul_Totem-C"
+  },
+  {
+    "location": "Soul_Totem-Crossroads_Goam_Journal",
+    "item": "Soul_Totem-C"
+  },
+  {
+    "location": "Soul_Totem-Crossroads_Shops",
+    "item": "Soul_Totem-B"
+  },
+  {
+    "location": "Soul_Totem-Crossroads_Mawlek_Upper",
+    "item": "Soul_Totem-B"
+  },
+  {
+    "location": "Soul_Totem-Crossroads_Acid",
+    "item": "Soul_Totem-C"
+  },
+  {
+    "location": "Soul_Totem-Crossroads_Mawlek_Lower",
+    "item": "Soul_Totem-E"
+  },
+  {
+    "location": "Soul_Totem-Crossroads_Myla",
+    "item": "Soul_Totem-A"
+  },
+  {
+    "location": "Soul_Totem-Ancestral_Mound",
+    "item": "Soul_Totem-F"
+  },
+  {
+    "location": "Soul_Totem-Distant_Village",
+    "item": "Soul_Totem-D"
+  },
+  {
+    "location": "Soul_Totem-Deepnest_Vessel",
+    "item": "Soul_Totem-E"
+  },
+  {
+    "location": "Soul_Totem-Mask_Maker",
+    "item": "Soul_Totem-B"
+  },
+  {
+    "location": "Soul_Totem-Lower_Kingdom's_Edge_1",
+    "item": "Soul_Totem-B"
+  },
+  {
+    "location": "Soul_Totem-Lower_Kingdom's_Edge_2",
+    "item": "Soul_Totem-C"
+  },
+  {
+    "location": "Soul_Totem-Upper_Kingdom's_Edge",
+    "item": "Soul_Totem-B"
+  },
+  {
+    "location": "Soul_Totem-Kingdom's_Edge_Camp",
+    "item": "Soul_Totem-A"
+  },
+  {
+    "location": "Soul_Totem-Oro_Dive_2",
+    "item": "Soul_Totem-C"
+  },
+  {
+    "location": "Soul_Totem-Oro_Dive_1",
+    "item": "Soul_Totem-B"
+  },
+  {
+    "location": "Soul_Totem-Oro",
+    "item": "Soul_Totem-A"
+  },
+  {
+    "location": "Soul_Totem-420_Geo_Rock",
+    "item": "Soul_Totem-B"
+  },
+  {
+    "location": "Soul_Totem-Beast's_Den",
+    "item": "Soul_Totem-A"
+  },
+  {
+    "location": "Soul_Totem-Greenpath_Hunter's_Journal",
+    "item": "Soul_Totem-C"
+  },
+  {
+    "location": "Soul_Totem-Greenpath_MMC",
+    "item": "Soul_Totem-C"
+  },
+  {
+    "location": "Soul_Totem-Greenpath_Below_Toll",
+    "item": "Soul_Totem-C"
+  },
+  {
+    "location": "Soul_Totem-Before_Pilgrim's_Way",
+    "item": "Soul_Totem-C"
+  },
+  {
+    "location": "Soul_Totem-Pilgrim's_Way",
+    "item": "Soul_Totem-A"
+  },
+  {
+    "location": "Soul_Totem-Fungal_Core",
+    "item": "Soul_Totem-C"
+  },
+  {
+    "location": "Soul_Totem-Top_Left_Queen's_Gardens",
+    "item": "Soul_Totem-C"
+  },
+  {
+    "location": "Soul_Totem-Below_Marmu",
+    "item": "Soul_Totem-B"
+  },
+  {
+    "location": "Soul_Totem-Upper_Crystal_Peak",
+    "item": "Soul_Totem-A"
+  },
+  {
+    "location": "Soul_Totem-Hallownest_Crown",
+    "item": "Soul_Totem-B"
+  },
+  {
+    "location": "Soul_Totem-Outside_Crystallized_Mound",
+    "item": "Soul_Totem-A"
+  },
+  {
+    "location": "Soul_Totem-Crystal_Heart_1",
+    "item": "Soul_Totem-B"
+  },
+  {
+    "location": "Soul_Totem-Crystal_Heart_2",
+    "item": "Soul_Totem-C"
+  },
+  {
+    "location": "Soul_Totem-Crystallized_Mound",
+    "item": "Soul_Totem-C"
+  },
+  {
+    "location": "Soul_Totem-Resting_Grounds",
+    "item": "Soul_Totem-E"
+  },
+  {
+    "location": "Soul_Totem-Below_Xero",
+    "item": "Soul_Totem-B"
+  },
+  {
+    "location": "Soul_Totem-Sanctum_Below_Soul_Master",
+    "item": "Soul_Totem-D"
+  },
+  {
+    "location": "Soul_Totem-Sanctum_Below_Chest",
+    "item": "Soul_Totem-A"
+  },
+  {
+    "location": "Soul_Totem-Sanctum_Above_Grub",
+    "item": "Soul_Totem-G"
+  },
+  {
+    "location": "Soul_Totem-Waterways_Entrance",
+    "item": "Soul_Totem-C"
+  },
+  {
+    "location": "Soul_Totem-Top_Left_Waterways",
+    "item": "Soul_Totem-B"
+  },
+  {
+    "location": "Soul_Totem-Waterways_East",
+    "item": "Soul_Totem-C"
+  },
+  {
+    "location": "Soul_Totem-Waterways_Flukemarm",
+    "item": "Soul_Totem-B"
+  },
+  {
+    "location": "Soul_Totem-White_Palace_Entrance",
+    "item": "Soul_Totem-Palace"
+  },
+  {
+    "location": "Soul_Totem-White_Palace_Hub",
+    "item": "Soul_Totem-Palace"
+  },
+  {
+    "location": "Soul_Totem-White_Palace_Left",
+    "item": "Soul_Totem-Palace"
+  },
+  {
+    "location": "Soul_Totem-White_Palace_Final",
+    "item": "Soul_Totem-Palace"
+  },
+  {
+    "location": "Soul_Totem-White_Palace_Right",
+    "item": "Soul_Totem-Palace"
+  },
+  {
+    "location": "Soul_Totem-Path_of_Pain_Below_Lever",
+    "item": "Soul_Totem-Path_of_Pain"
+  },
+  {
+    "location": "Soul_Totem-Path_of_Pain_Left_of_Lever",
+    "item": "Soul_Totem-Path_of_Pain"
+  },
+  {
+    "location": "Soul_Totem-Path_of_Pain_Entrance",
+    "item": "Soul_Totem-Path_of_Pain"
+  },
+  {
+    "location": "Soul_Totem-Path_of_Pain_Second",
+    "item": "Soul_Totem-Path_of_Pain"
+  },
+  {
+    "location": "Soul_Totem-Path_of_Pain_Hidden",
+    "item": "Soul_Totem-Path_of_Pain"
+  },
+  {
+    "location": "Soul_Totem-Path_of_Pain_Below_Thornskip",
+    "item": "Soul_Totem-Path_of_Pain"
+  },
+  {
+    "location": "Soul_Totem-Path_of_Pain_Final",
+    "item": "Soul_Totem-Path_of_Pain"
+  },
+  {
+    "location": "Soul_Totem-Pale_Lurker",
+    "item": "Soul_Totem-G"
+  },
+  {
+    "location": "Lore_Tablet-City_Entrance",
+    "item": "Lore_Tablet-City_Entrance"
+  },
+  {
+    "location": "Lore_Tablet-Pleasure_House",
+    "item": "Lore_Tablet-Pleasure_House"
+  },
+  {
+    "location": "Lore_Tablet-Sanctum_Entrance",
+    "item": "Lore_Tablet-Sanctum_Entrance"
+  },
+  {
+    "location": "Lore_Tablet-Sanctum_Past_Soul_Master",
+    "item": "Lore_Tablet-Sanctum_Past_Soul_Master"
+  },
+  {
+    "location": "Lore_Tablet-Watcher's_Spire",
+    "item": "Lore_Tablet-Watcher's_Spire"
+  },
+  {
+    "location": "Lore_Tablet-Archives_Upper",
+    "item": "Lore_Tablet-Archives_Upper"
+  },
+  {
+    "location": "Lore_Tablet-Archives_Left",
+    "item": "Lore_Tablet-Archives_Left"
+  },
+  {
+    "location": "Lore_Tablet-Archives_Right",
+    "item": "Lore_Tablet-Archives_Right"
+  },
+  {
+    "location": "Lore_Tablet-Pilgrim's_Way_1",
+    "item": "Lore_Tablet-Pilgrim's_Way_1"
+  },
+  {
+    "location": "Lore_Tablet-Pilgrim's_Way_2",
+    "item": "Lore_Tablet-Pilgrim's_Way_2"
+  },
+  {
+    "location": "Lore_Tablet-Mantis_Outskirts",
+    "item": "Lore_Tablet-Mantis_Outskirts"
+  },
+  {
+    "location": "Lore_Tablet-Mantis_Village",
+    "item": "Lore_Tablet-Mantis_Village"
+  },
+  {
+    "location": "Lore_Tablet-Greenpath_Upper_Hidden",
+    "item": "Lore_Tablet-Greenpath_Upper_Hidden"
+  },
+  {
+    "location": "Lore_Tablet-Greenpath_Below_Toll",
+    "item": "Lore_Tablet-Greenpath_Below_Toll"
+  },
+  {
+    "location": "Lore_Tablet-Greenpath_Lifeblood",
+    "item": "Lore_Tablet-Greenpath_Lifeblood"
+  },
+  {
+    "location": "Lore_Tablet-Greenpath_Stag",
+    "item": "Lore_Tablet-Greenpath_Stag"
+  },
+  {
+    "location": "Lore_Tablet-Greenpath_QG",
+    "item": "Lore_Tablet-Greenpath_QG"
+  },
+  {
+    "location": "Lore_Tablet-Greenpath_Lower_Hidden",
+    "item": "Lore_Tablet-Greenpath_Lower_Hidden"
+  },
+  {
+    "location": "Lore_Tablet-Dung_Defender",
+    "item": "Lore_Tablet-Dung_Defender"
+  },
+  {
+    "location": "Lore_Tablet-Spore_Shroom",
+    "item": "Lore_Tablet-Spore_Shroom"
+  },
+  {
+    "location": "Lore_Tablet-Fungal_Wastes_Hidden",
+    "item": "Lore_Tablet-Fungal_Wastes_Hidden"
+  },
+  {
+    "location": "Lore_Tablet-Fungal_Wastes_Below_Shrumal_Ogres",
+    "item": "Lore_Tablet-Fungal_Wastes_Below_Shrumal_Ogres"
+  },
+  {
+    "location": "Lore_Tablet-Fungal_Core",
+    "item": "Lore_Tablet-Fungal_Core"
+  },
+  {
+    "location": "Lore_Tablet-Ancient_Basin",
+    "item": "Lore_Tablet-Ancient_Basin"
+  },
+  {
+    "location": "Lore_Tablet-King's_Pass_Focus",
+    "item": "Lore_Tablet-King's_Pass_Focus"
+  },
+  {
+    "location": "Lore_Tablet-King's_Pass_Fury",
+    "item": "Lore_Tablet-King's_Pass_Fury"
+  },
+  {
+    "location": "Lore_Tablet-King's_Pass_Exit",
+    "item": "Lore_Tablet-King's_Pass_Exit"
+  },
+  {
+    "location": "Lore_Tablet-World_Sense",
+    "item": "Lore_Tablet-World_Sense"
+  },
+  {
+    "location": "Lore_Tablet-Howling_Cliffs",
+    "item": "Lore_Tablet-Howling_Cliffs"
+  },
+  {
+    "location": "Lore_Tablet-Kingdom's_Edge",
+    "item": "Lore_Tablet-Kingdom's_Edge"
+  },
+  {
+    "location": "Lore_Tablet-Palace_Workshop",
+    "item": "Lore_Tablet-Palace_Workshop"
+  },
+  {
+    "location": "Lore_Tablet-Palace_Throne",
+    "item": "Lore_Tablet-Palace_Throne"
+  },
+  {
+    "location": "Lore_Tablet-Path_of_Pain_Entrance",
+    "item": "Lore_Tablet-Path_of_Pain_Entrance"
+  }
+]
