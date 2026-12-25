@@ -1,0 +1,11 @@
+SPDX-FileCopyrightText: RandomizerMod contributors
+SPDX-License-Identifier: GPL-3.0-only
+
+This notice applies to the adjacent vanilla.json file.
+Derived from the Vanilla entries in RandomizerMod's pool data:
+https://github.com/homothetyhk/RandomizerMod/blob/master/RandomizerMod/Resources/Data/pools.json
+
+Adaptation recorded on 2026-12-22 by the HKMP.ItemSync contributors.
+The vanilla placements were extracted and deduplicated into a flat catalog.
+Originally licensed under LGPL 2.1. This copy is distributed under GPLv3
+under the option in section 3 of LGPL 2.1. See LICENSE.txt at the project root.

@@ -1,0 +1,770 @@
+[
+  {
+    "field": "hasDash",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasWalljump",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasSuperDash",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasShadowDash",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasAcidArmour",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasDoubleJump",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasDreamNail",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "dreamNailUpgraded",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasNailArt",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasCyclone",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasDashSlash",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasUpwardSlash",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasAllNailArts",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasLantern",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasTramPass",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasQuill",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasCityKey",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasSlykey",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasWhiteKey",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasMenderKey",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasWaterwaysKey",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasSpaKey",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasLoveKey",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasKingsBrand",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasXunFlower",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasCharm",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasMap",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasJournal",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hasHuntersMark",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "metStag",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "metCornifer",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "metIselda",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "metSlyShop",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "metQueen",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "metNailsmith",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "metHunter",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "metRelicDealer",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "metJinn",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "metXun",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "metMoth",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "metQuirrel",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "metElderbug",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "metBanker",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "metEmilitia",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "metCloth",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "brettaRescued",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "jijiMet",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "slyRescued",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "savedCloth",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "visitedDirtmouth",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "visitedCrossroads",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "visitedGreenpath",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "visitedFungus",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "visitedHive",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "visitedCrossroadsInfected",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "visitedRuins",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "visitedMines",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "visitedRoyalGardens",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "visitedFogCanyon",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "visitedDeepnest",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "visitedRestingGrounds",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "visitedWaterways",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "visitedAbyss",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "visitedOutskirts",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "visitedWhitePalace",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "visitedCliffs",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "visitedAbyssLower",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "visitedMines10",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "openedTown",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "openedTownBuilding",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "openedCrossroads",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "openedGreenpath",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "openedRuins1",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "openedRuins2",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "openedFungalWastes",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "openedRoyalGardens",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "openedRestingGrounds",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "openedDeepnest",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "openedStagNest",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "openedPalaceGrounds",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "openedMapperShop",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "openedSlyShop",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "corniferIntroduced",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "corniferAtHome",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "brettaSeenBench",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "brettaSeenBed",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "elderbugRequestedFlower",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "elderbugGaveFlower",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "xunFlowerGiven",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "xunRewardGiven",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "clothInTown",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "clothLeftTown",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "zoteRescuedDeepnest",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "zoteDefeated",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "clothGhostSpoken",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "bankerAccountPurchased",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "bankerSpaMet",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "bankerTheftCheck",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "bankerDeclined",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "metLegEater",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "paidLegEater",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "refusedLegEater",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "queenTalk1",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "queenTalk2",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "queenDung1",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "queenDung2",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "queenHornet",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "maskmakerMet",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "midwifeMet",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "metNailmasterMato",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "metNailmasterSheo",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "metNailmasterOro",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "jijiDoorUnlocked",
+    "category": "Doors",
+    "consumeSimpleKey": true
+  },
+  {
+    "field": "openedWaterwaysManhole",
+    "category": "Doors",
+    "consumeSimpleKey": true
+  },
+  {
+    "field": "bathHouseOpened",
+    "category": "Doors",
+    "consumeSimpleKey": true
+  },
+  {
+    "field": "godseekerUnlocked",
+    "category": "Doors",
+    "consumeSimpleKey": true
+  },
+  {
+    "field": "openedTramLower",
+    "category": "Doors"
+  },
+  {
+    "field": "openedTramRestingGrounds",
+    "category": "Doors"
+  },
+  {
+    "field": "tramOpenedDeepnest",
+    "category": "Doors"
+  },
+  {
+    "field": "tramOpenedCrossroads",
+    "category": "Doors"
+  },
+  {
+    "field": "mineLiftOpened",
+    "category": "Doors"
+  },
+  {
+    "field": "menderDoorOpened",
+    "category": "Doors"
+  },
+  {
+    "field": "openedMageDoor",
+    "category": "Doors"
+  },
+  {
+    "field": "openedMageDoor_v2",
+    "category": "Doors"
+  },
+  {
+    "field": "openedCityGate",
+    "category": "Doors"
+  },
+  {
+    "field": "cityGateClosed",
+    "category": "Switches"
+  },
+  {
+    "field": "city2_sewerDoor",
+    "category": "Doors"
+  },
+  {
+    "field": "openedLoveDoor",
+    "category": "Doors"
+  },
+  {
+    "field": "waterwaysGate",
+    "category": "Doors"
+  },
+  {
+    "field": "waterwaysAcidDrained",
+    "category": "Doors"
+  },
+  {
+    "field": "abyssGateOpened",
+    "category": "Doors"
+  },
+  {
+    "field": "openedBlackEggPath",
+    "category": "Doors"
+  },
+  {
+    "field": "openedBlackEggDoor",
+    "category": "Doors"
+  },
+  {
+    "field": "tollBenchCity",
+    "category": "Doors"
+  },
+  {
+    "field": "kingsStationNonDisplay",
+    "category": "Doors"
+  },
+  {
+    "field": "queensStationNonDisplay",
+    "category": "Doors"
+  },
+  {
+    "field": "openedGardensStagStation",
+    "category": "Doors"
+  },
+  {
+    "field": "watcherChandelier",
+    "category": "Switches"
+  },
+  {
+    "field": "whitePalace05_lever",
+    "category": "Switches"
+  },
+  {
+    "field": "whitePalaceMidWarp",
+    "category": "Switches"
+  },
+  {
+    "field": "whitePalaceOrb_1",
+    "category": "Switches"
+  },
+  {
+    "field": "whitePalaceOrb_2",
+    "category": "Switches"
+  },
+  {
+    "field": "whitePalaceOrb_3",
+    "category": "Switches"
+  },
+  {
+    "field": "cityLift1_isUp",
+    "category": "Switches"
+  },
+  {
+    "field": "cityLift2_isUp",
+    "category": "Switches"
+  },
+  {
+    "field": "cityBridge1",
+    "category": "Switches"
+  },
+  {
+    "field": "cityBridge2",
+    "category": "Switches"
+  },
+  {
+    "field": "liftArrival",
+    "category": "Switches"
+  },
+  {
+    "field": "crossroadsMawlekWall",
+    "category": "Breakables"
+  },
+  {
+    "field": "falseKnightWallRepaired",
+    "category": "Breakables"
+  },
+  {
+    "field": "falseKnightWallBroken",
+    "category": "Breakables"
+  },
+  {
+    "field": "deepnestWall",
+    "category": "Breakables"
+  },
+  {
+    "field": "bathHouseWall",
+    "category": "Breakables"
+  },
+  {
+    "field": "brokenMageWindow",
+    "category": "Breakables"
+  },
+  {
+    "field": "brokenMageWindowGlass",
+    "category": "Breakables"
+  },
+  {
+    "field": "brokeMinersWall",
+    "category": "Breakables"
+  },
+  {
+    "field": "restingGroundsCryptWall",
+    "category": "Breakables"
+  },
+  {
+    "field": "menderSignBroken",
+    "category": "Breakables"
+  },
+  {
+    "field": "allBelieverTabletsDestroyed",
+    "category": "Breakables"
+  },
+  {
+    "field": "lurienDefeated",
+    "category": "Bosses"
+  },
+  {
+    "field": "hegemolDefeated",
+    "category": "Bosses"
+  },
+  {
+    "field": "monomonDefeated",
+    "category": "Bosses"
+  },
+  {
+    "field": "killedMawlek",
+    "category": "Bosses"
+  },
+  {
+    "field": "killedFalseKnight",
+    "category": "Bosses"
+  },
+  {
+    "field": "killedMantisLord",
+    "category": "Bosses"
+  },
+  {
+    "field": "killedMageLord",
+    "category": "Bosses"
+  },
+  {
+    "field": "killedDungDefender",
+    "category": "Bosses"
+  },
+  {
+    "field": "killedFlukeMother",
+    "category": "Bosses"
+  },
+  {
+    "field": "killedHornet",
+    "category": "Bosses"
+  },
+  {
+    "field": "killedTraitorLord",
+    "category": "Bosses"
+  },
+  {
+    "field": "killedOblobble",
+    "category": "Bosses"
+  },
+  {
+    "field": "killedHollowKnight",
+    "category": "Bosses"
+  },
+  {
+    "field": "killedFinalBoss",
+    "category": "Bosses"
+  },
+  {
+    "field": "falseKnightDefeated",
+    "category": "Bosses"
+  },
+  {
+    "field": "falseKnightDreamDefeated",
+    "category": "Bosses"
+  },
+  {
+    "field": "falseKnightOrbsCollected",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "hornet1Defeated",
+    "category": "Bosses"
+  },
+  {
+    "field": "hornetOutskirtsDefeated",
+    "category": "Bosses"
+  },
+  {
+    "field": "mageLordDreamDefeated",
+    "category": "Bosses"
+  },
+  {
+    "field": "mageLordOrbsCollected",
+    "category": "Bosses"
+  },
+  {
+    "field": "mageLordDefeated",
+    "category": "Bosses"
+  },
+  {
+    "field": "infectedKnightDreamDefeated",
+    "category": "Bosses"
+  },
+  {
+    "field": "infectedKnightOrbsCollected",
+    "category": "Bosses"
+  },
+  {
+    "field": "defeatedMantisLords",
+    "category": "Bosses"
+  },
+  {
+    "field": "defeatedDungDefender",
+    "category": "Bosses"
+  },
+  {
+    "field": "megaMossChargerDefeated",
+    "category": "Bosses"
+  },
+  {
+    "field": "defeatedDoubleBlockers",
+    "category": "Bosses"
+  },
+  {
+    "field": "defeatedMegaJelly",
+    "category": "Bosses"
+  },
+  {
+    "field": "duskKnightDefeated",
+    "category": "Bosses"
+  },
+  {
+    "field": "defeatedMegaBeamMiner",
+    "category": "WorldProgress"
+  },
+  {
+    "field": "defeatedMegaBeamMiner2",
+    "category": "WorldProgress"
+  }
+]
