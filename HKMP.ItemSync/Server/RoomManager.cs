@@ -2386,8 +2386,8 @@ namespace HkmpItemSync.Server.Rooms
                 message = "This room is bound to your original personal save. Restore the saved ItemSync session from the title screen; joining with a different save is not allowed.";
                 return false;
             }
-            if (!string.IsNullOrWhiteSpace(room.SessionId) &&
-                !string.Equals(room.SessionId, recoverySessionId ?? string.Empty, StringComparison.Ordinal))
+            if (!string.IsNullOrWhiteSpace(recoverySessionId) &&
+                !string.Equals(room.SessionId, recoverySessionId, StringComparison.Ordinal))
             {
                 message = "Open your original personal save and reconnect to this server.";
                 return false;

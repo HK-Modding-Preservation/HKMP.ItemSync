@@ -32,6 +32,7 @@ namespace HkmpItemSync.UI
         private float _statusUntil;
         private string _lastResult;
         private bool _editing;
+        private int _escapeHandledFrame = -1;
         private RectTransform _focusLine;
         private static Font _headerFont;
         private static Font _bodyFont;
@@ -591,18 +592,16 @@ namespace HkmpItemSync.UI
                     selected = system.currentSelectedGameObject;
                 }
             }
+            if (Input.GetKeyDown(KeyCode.Escape))
+            {
+                if (_escapeHandledFrame != Time.frameCount) HandleEscapeKey(selected);
+                return;
+            }
+            var input = selected == null ? null : selected.GetComponent<InputField>();
             if (selected != null && !selected.transform.IsChildOf(_pausePanel))
             {
                 _focusLine.gameObject.SetActive(false);
                 _lastSelectedControl = null;
-                _editing = false;
-                return;
-            }
-            var input = selected == null ? null : selected.GetComponent<InputField>();
-            if (Input.GetKeyDown(KeyCode.Escape))
-            {
-                if (input != null && (_editing || input.isFocused)) input.DeactivateInputField();
-                else GoBack();
                 _editing = false;
                 return;
             }
@@ -658,6 +657,17 @@ namespace HkmpItemSync.UI
         {
             var first = _pauseContent.GetComponentsInChildren<Selectable>().FirstOrDefault(c => c.IsInteractable());
             (first ?? (Selectable)_closeButton).Select();
+        }
+
+        private void HandleEscapeKey(GameObject selected)
+        {
+            _escapeHandledFrame = Time.frameCount;
+            var input = selected == null ? null : selected.GetComponent<InputField>();
+            if (input != null && input.transform.IsChildOf(_pausePanel) && (_editing || input.isFocused))
+                input.DeactivateInputField();
+            else
+                GoBack();
+            _editing = false;
         }
 
         private void OnClientInstanceChanged(SyncClient current)
@@ -776,6 +786,15 @@ namespace HkmpItemSync.UI
 
         private void OnUiSetState(On.UIManager.orig_SetState original, UIManager manager, UIState state)
         {
+            if (state != UIState.PAUSED)
+            {
+                if (_escapeHandledFrame == Time.frameCount) return;
+                if (_pauseVisible && _panelOpen && Input.GetKeyDown(KeyCode.Escape))
+                {
+                    HandleEscapeKey(EventSystem.current == null ? null : EventSystem.current.currentSelectedGameObject);
+                    return;
+                }
+            }
             original(manager, state);
             if (_currentUiState == state && _hostWindowVisible) return;
             _currentUiState = state;
